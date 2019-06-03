@@ -1,0 +1,1 @@
+![Copyright Free](https://www.plagiarismtoday.com/wp-content/uploads/2010/01/copyright-free-98566_1280-250x250.png)
